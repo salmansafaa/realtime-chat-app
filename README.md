@@ -1,0 +1,2 @@
+# realtime-chat-app
+ICT602 INDIVIDUAL ASSIGNMENT
